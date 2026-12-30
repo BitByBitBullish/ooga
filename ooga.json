@@ -1,1 +1,7 @@
-{ "standard": 2, "characters": ["bitbybitbullish"] }
+{
+  "standard": 2,
+  "characters": [
+    "bitbybitbullish"
+  ],
+  "mainRoom": true
+}
