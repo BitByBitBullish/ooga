@@ -1,4 +1,10 @@
 {
   "format": 1,
-  "room": "HQ-12"
+  "room": "HQ-12",
+  "layouts": [
+    {
+      "name": "The Bitcoin Block",
+      "interior": "room-data.json"
+    }
+  ]
 }
